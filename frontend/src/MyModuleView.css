@@ -1,4 +1,4 @@
-/* CSS 토큰은 apps/web/src/styles/global.css의 --fs-* 변수를 사용합니다. */
+/* CSS 토큰은 Fieldstack apps/web/src/styles/global.css의 변수를 사용합니다 (--text, --bg-surface, --border, --primary, --err 등 — --fs-* 접두사는 없음). */
 
 .my-module-page {
   display: flex;
@@ -18,21 +18,21 @@
   margin: 0;
   font-size: 1.5rem;
   font-weight: 700;
-  color: var(--fs-text-primary);
+  color: var(--text);
 }
 
 .my-module-subtitle {
   margin: 0;
   font-size: 0.85rem;
-  color: var(--fs-text-secondary);
+  color: var(--text-muted);
 }
 
 .my-module-error {
   padding: 10px 14px;
   border-radius: 8px;
-  background: color-mix(in srgb, var(--fs-danger) 12%, transparent);
-  border: 1px solid color-mix(in srgb, var(--fs-danger) 30%, transparent);
-  color: var(--fs-danger);
+  background: color-mix(in srgb, var(--err) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--err) 30%, transparent);
+  color: var(--err);
   font-size: 0.85rem;
 }
 
@@ -46,10 +46,10 @@
   flex: 1;
   max-width: 360px;
   padding: 7px 12px;
-  border: 1px solid var(--fs-border);
+  border: 1px solid var(--border);
   border-radius: 8px;
-  background: var(--fs-bg-secondary);
-  color: var(--fs-text-primary);
+  background: var(--bg-elevated);
+  color: var(--text);
   font-size: 0.875rem;
   font-family: inherit;
   transition: border-color 120ms ease;
@@ -57,12 +57,12 @@
 }
 
 .my-module-input::placeholder {
-  color: var(--fs-text-secondary);
+  color: var(--text-muted);
 }
 
 .my-module-input:focus {
   outline: none;
-  border-color: var(--fs-primary);
+  border-color: var(--primary);
 }
 
 .my-module-input:disabled {
