@@ -20,7 +20,7 @@ my-module/
     └── src/
         ├── index.ts             ← View export
         ├── MyModuleView.tsx     ← 메인 React 컴포넌트
-        ├── MyModuleView.css     ← 스타일 (--fs-* 토큰)
+        ├── MyModuleView.css     ← 스타일 (global.css 토큰: --text, --bg-surface, --border, --primary 등)
         └── api.ts               ← API 호출 헬퍼
 ```
 
